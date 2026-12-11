@@ -8,5 +8,5 @@ options:
     description: Enable leader election
   tensorboard-image:
     type: string
-    default: "docker.io/charmedkubeflow/tensorflow:2.5.1-2836bb9"
+    default: "docker.io/charmedkubeflow/tensorflow:2.5.1-ed48e0d-20261211174407"
     description: Tensorboard image used for visualizations
