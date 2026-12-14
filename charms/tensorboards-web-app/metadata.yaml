@@ -9,9 +9,8 @@ source: https://github.com/canonical/kubeflow-tensorboards-operator/
 containers:
   tensorboards-web-app:
     resource: tensorboards-web-app-image
-    # Upstream uses UID 1000, which Juju reserves. Revert to 584792/584792 for the rock image.
-    uid: 999
-    gid: 0
+    uid: 584792
+    gid: 584792
 resources:
   tensorboards-web-app-image:
     type: oci-image
