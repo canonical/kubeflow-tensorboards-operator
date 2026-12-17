@@ -16,7 +16,7 @@ resources:
   tensorboard-controller-image:
     type: oci-image
     description: OCI image for Tensorboard Controller
-    upstream-source: docker.io/charmedkubeflow/tensorboard-controller:1.11.1-ambient-31d4d96-20261116103758
+    upstream-source: docker.io/charmedkubeflow/tensorboard-controller:1.11.1-ambient-77b6fb7-20261201052200
 requires:
   gateway-info:
     interface: istio-gateway-info
